@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cpt-marrom: #300500;
+  --color-cpt-laranja: #FF4900;
+}
+
+body {
+  background-color: #F9F5F2; /* Cor bege de fundo */
+  color: #300500;
+}

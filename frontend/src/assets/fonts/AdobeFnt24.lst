@@ -1,0 +1,252 @@
+%!Adobe-FontList 1.24
+%Locale:0x409
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/AdobeFnt24.lst
+FileLength:5907
+FileModTime:746639943
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ArialMT
+FamilyName:Arial
+StyleName:Regular
+MenuName:Arial
+StyleBits:0
+WeightClass:400
+WidthClass:5
+AngleClass:0
+FullName:Arial
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/Arial.ttf
+DataFormat:sfntData
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:773236
+FileModTime:736758104
+NameArray:0,Mac,4,Arial
+NameArray:0,Win,1,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BricolageGrotesque-96ptExtraBold
+FamilyName:Bricolage Grotesque
+StyleName:96pt ExtraBold
+MenuName:Bricolage Grotesque 96pt ExtraBold
+FamilyPrefix:BricolageGrotesque
+StyleBits:0
+WeightClass:800
+WidthClass:5
+AngleClass:0
+FullName:Bricolage Grotesque 96pt ExtraBold
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/BricolageGrotesque-96ptExtraBold.ttf
+DataFormat:sfntData
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:TrueTypeVariableFont
+FileLength:407844
+FileModTime:746627491
+NameArray:0,Win,1,Bricolage Grotesque 96pt ExtraBold
+NameArray:0,Win,16,Bricolage Grotesque
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:DINPro-Bold
+FamilyName:DIN Pro
+StyleName:Bold
+MenuName:DIN Pro Bold
+StyleBits:2
+WeightClass:700
+WidthClass:5
+AngleClass:0
+FullName:DIN Pro Bold
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/DINPro-Bold.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:143848
+FileModTime:746627490
+NameArray:0,Mac,18,DIN Pro Bold
+NameArray:0,Mac,4,DIN Pro Bold
+NameArray:0,Win,1,DIN Pro Bold
+NameArray:0,Win,16,DIN Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:DINPro-Light
+FamilyName:DIN Pro
+StyleName:Light
+MenuName:DIN Pro Light
+StyleBits:0
+WeightClass:300
+WidthClass:5
+AngleClass:0
+FullName:DIN Pro Light
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/DINPro-Light.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:139220
+FileModTime:746627490
+NameArray:0,Mac,18,DIN Pro Light
+NameArray:0,Mac,4,DIN Pro Light
+NameArray:0,Win,1,DIN Pro Light
+NameArray:0,Win,16,DIN Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:DINPro-Medium
+FamilyName:DIN Pro
+StyleName:Medium
+MenuName:DIN Pro Medium
+StyleBits:0
+WeightClass:500
+WidthClass:5
+AngleClass:0
+FullName:DIN Pro Medium
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/DINPro-Medium.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:140816
+FileModTime:746627497
+NameArray:0,Mac,18,DIN Pro Medium
+NameArray:0,Mac,4,DIN Pro Medium
+NameArray:0,Win,1,DIN Pro Medium
+NameArray:0,Win,16,DIN Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:DINPro
+FamilyName:DIN Pro
+StyleName:Regular
+MenuName:DIN Pro Regular
+StyleBits:0
+WeightClass:400
+WidthClass:5
+AngleClass:0
+FullName:DIN Pro
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/DINPro.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:139444
+FileModTime:746627487
+NameArray:0,Mac,18,DIN Pro
+NameArray:0,Mac,4,DIN Pro
+NameArray:0,Win,1,DIN Pro Regular
+NameArray:0,Win,16,DIN Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Manrope-Medium
+FamilyName:Manrope
+StyleName:Medium
+MenuName:Manrope Medium
+StyleBits:0
+WeightClass:500
+WidthClass:5
+AngleClass:0
+FullName:Manrope Medium
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/Manrope-Medium.ttf
+DataFormat:sfntData
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:92472
+FileModTime:746627493
+NameArray:0,Win,1,Manrope Medium
+NameArray:0,Win,16,Manrope
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Manrope-Regular
+FamilyName:Manrope
+StyleName:Regular
+MenuName:Manrope
+StyleBits:0
+WeightClass:400
+WidthClass:5
+AngleClass:0
+FullName:Manrope Regular
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/Manrope-Regular.ttf
+DataFormat:sfntData
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:92380
+FileModTime:746627496
+NameArray:0,Win,1,Manrope
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:OpenSans-Regular
+FamilyName:Open Sans
+StyleName:Regular
+MenuName:Open Sans
+FamilyPrefix:OpenSansRoman
+StyleBits:0
+WeightClass:400
+WidthClass:5
+AngleClass:0
+FullName:Open Sans Regular
+WritingScript:Roman
+OutlineFileName:/Users/balaiodesign/Documents/Freelas_Balaio/Capitão_Redighieri_Chocolates/Manual/Pasta Editavel_Manual_Capitao_Redighieri/Document fonts/OpenSans-Regular.ttf
+DataFormat:sfntData
+hasSVG:no
+hasSBIX:no
+hasCOLR:no
+VariableFontType:TrueTypeVariableFont
+FileLength:529640
+FileModTime:746627489
+NameArray:0,Win,1,Open Sans
+%EndFont
+
