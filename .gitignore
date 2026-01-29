@@ -11,3 +11,9 @@ frontend/dist/
 .env
 .vscode/
 
+venv/
+__pycache__/
+*.db
+.env
+node_modules/
+dist/

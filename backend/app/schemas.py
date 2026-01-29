@@ -7,10 +7,12 @@ class ProductBase(BaseModel):
     name: str
     description: Optional[str] = None
     price: float
+    stock: int = 0
     image_url: Optional[str] = None
     category: Optional[str] = None
     is_featured: bool = False
     in_carousel: bool = False
+    is_digital_menu: bool = False
     is_active: bool = True
 
 class ProductCreate(ProductBase):
@@ -19,26 +21,20 @@ class ProductCreate(ProductBase):
 class Product(ProductBase):
     id: int
     created_at: datetime
+    class Config: from_attributes = True 
 
-    class Config:
-        from_attributes = True # Permite ler dados do SQLAlchemy
+# --- SCHEMAS DE PEDIDO ---
+class OrderBase(BaseModel):
+    product_id: int
+    product_name: str
+    price: float
+    table_number: int = 0
+    status: str = "Pendente"
 
-# --- SCHEMAS de USUÁRIO ---
-class UserBase(BaseModel):
-    email: EmailStr
-    full_name: Optional[str] = None
+class OrderCreate(OrderBase):
+    pass
 
-class UserCreate(UserBase):
-    password: str
-
-class User(UserBase):
+class Order(OrderBase):
     id: int
-    is_admin: bool
-
-    class Config:
-        from_attributes = True
-
-# --- SCHEMA DE TOKEN (Para o Login do Admin) ---
-class Token(BaseModel):
-    access_token: str
-    token_type: str
+    created_at: datetime
+    class Config: from_attributes = True
